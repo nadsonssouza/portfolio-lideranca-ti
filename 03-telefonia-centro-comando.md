@@ -1,18 +1,19 @@
-# Comunicação e visibilidade operacional em um hospital 24x7
+# Telefonia IP em nuvem no HOEB: 160 ramais
 
-**Contexto:** Hospital Ortopédico do Estado da Bahia (HOEB).  
-**Meu papel:** Coordenador de TI.
+**Contexto:** Hospital Ortopédico do Estado da Bahia (HOEB), em operação 24x7.  
+**Meu papel:** Coordenador de TI.  
+**Entrada em produção:** outubro de 2025.
 
-## Entrega 1: telefonia IP em nuvem
+## O desafio
 
-Coordenei a entrada em produção da telefonia IP em nuvem, entregue em outubro de 2025 com 160 ramais. O projeto modernizou a estrutura de comunicação interna em um ambiente no qual os setores precisam se comunicar continuamente.
+Modernizar a comunicação interna em um hospital em funcionamento. Os ramais são usados por áreas assistenciais e administrativas, por isso a mudança precisava levar em conta a continuidade da operação e o uso cotidiano pelas equipes.
 
-## Entrega 2: Centro de Comando Operacional
+## O que coordenei
 
-Acompanhei a implantação do Centro de Comando Operacional (CCO), com oito monitores e painéis para concentrar a visualização de indicadores. A entrega reuniu informações operacionais em um ponto de acompanhamento para a gestão.
+Coordenei a implantação e a entrada em produção da telefonia IP em nuvem, com **160 ramais**. O número documenta a abrangência da entrega, sem estimar ganho de custo ou de desempenho que não tenha sido medido.
 
 ## O resultado
 
-As duas entregas endereçaram problemas distintos: a telefonia estruturou a comunicação entre setores; o CCO reuniu informações para acompanhamento da operação. O escopo observável foi de 160 ramais e oito monitores. Não atribuo a essas entregas uma redução de filas ou de incidentes sem um indicador comparável.
+O hospital passou a operar a telefonia IP em nuvem para a comunicação interna. Essa foi uma entrega distinta do [Centro de Controle Operacional](07-cco-hoeb.md), que tratou da visibilidade do fluxo assistencial e da gestão de leitos.
 
 [Voltar ao portfólio](README.md)

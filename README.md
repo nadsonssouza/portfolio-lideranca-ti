@@ -11,8 +11,9 @@ No Hospital Ortopédico do Estado da Bahia (HOEB), sob gestão do Hospital Israe
 | Case | Onde | O que a entrega demonstra |
 | --- | --- | --- |
 | [Laudos no prontuário: PACSonWEB + Tasy](01-pacsonweb-tasy.md) | HOEB, 2025 | Integração de sistemas, testes e implantação com impacto direto no fluxo assistencial. |
+| [CCO do HOEB: dados em tempo real para a gestão de leitos](07-cco-hoeb.md) | HOEB, 2025 | Painéis integrados ao Tasy e visibilidade sobre altas, transporte e higienização. |
 | [Infraestrutura: renovação de 550 ativos](02-renovacao-infraestrutura.md) | HOEB | Priorização por criticidade e gestão de mudanças em operação 24x7. |
-| [Telefonia IP em nuvem e Centro de Comando](03-telefonia-centro-comando.md) | HOEB, 2025 | Coordenação de implantação de 160 ramais e visibilidade operacional. |
+| [Telefonia IP em nuvem: 160 ramais](03-telefonia-centro-comando.md) | HOEB, 2025 | Modernização da comunicação interna em um hospital 24x7. |
 | [Reimplantação de ERP e digitalização hospitalar](04-hospital-evangelico.md) | Hospital Evangélico da Bahia, 2013–2023 | Evolução de sistemas, infraestrutura e serviços com a operação em andamento. |
 | [Implantação de ERP hospitalar em múltiplos clientes](05-cpc-brasil.md) | CPC Brasil Sistemas, 2012–2013 | Implantação de sistemas de gestão hospitalar e transição para suporte. |
 | [ERP, relatórios e suporte na base da operação](06-insbot-unimed.md) | INSBOT e Hospital Unimed | Implantação, relatórios SQL, migração de sistemas e treinamento. |
